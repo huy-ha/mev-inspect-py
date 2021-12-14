@@ -213,6 +213,7 @@ def get_transaction_hashes(calls: List[Trace]) -> List[str]:
 async def geth_get_tx_traces_parity_format(base_provider, block_json):
     block_hash = block_json["hash"]
     block_trace = await geth_get_tx_traces(base_provider, block_hash)
+
     parity_traces = []
     for idx, trace in enumerate(block_trace["result"]):
         if "result" in trace:
@@ -223,10 +224,15 @@ async def geth_get_tx_traces_parity_format(base_provider, block_json):
 
 
 async def geth_get_tx_traces(base_provider, block_hash):
-    block_trace = await base_provider.make_request(
-        "debug_traceBlockByHash", [block_hash.hex(), {"tracer": "callTracer"}]
-    )
-    return block_trace
+    for _ in range(5):
+        try:
+            return await base_provider.make_request(
+                "debug_traceBlockByHash", [
+                    block_hash.hex(), {"tracer": "callTracer"}]
+            )
+        except Exception as e:
+            pass
+            logger.error(e)
 
 
 def unwrap_tx_trace_for_parity(
@@ -327,6 +333,13 @@ def geth_receipts_translator(block_json, geth_tx_receipts) -> List[Receipt]:
 
 
 def unwrap_tx_receipt_for_parity(block_json, tx_pos_in_block, tx_receipt) -> Receipt:
+    """
+    The sum of the base fee and tip fee taken
+    per unit gas is said to be the effective gas price and is
+    equivalent to the gas price that a user would have paid to
+    include their transaction before EIP-1559.
+    source: https://arxiv.org/pdf/2110.04753.pdf
+    """
     try:
         if tx_pos_in_block != int(tx_receipt["transactionIndex"], 16):
             print(
