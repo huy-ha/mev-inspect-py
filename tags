@@ -1,0 +1,62 @@
+!_TAG_FILE_FORMAT	2	/extended format; --format=1 will not append ;" to lines/
+!_TAG_FILE_SORTED	1	/0=unsorted, 1=sorted, 2=foldcase/
+!_TAG_PROGRAM_AUTHOR	Darren Hiebert	/dhiebert@users.sourceforge.net/
+!_TAG_PROGRAM_NAME	Exuberant Ctags	//
+!_TAG_PROGRAM_URL	http://ctags.sourceforge.net	/official site/
+!_TAG_PROGRAM_VERSION	5.9~svn20110310	//
+BLOCK_NUMBER_LAG	listener.py	/^BLOCK_NUMBER_LAG = 5$/;"	v
+COINBASE_API_BASE	mev_inspect/coinbase.py	/^COINBASE_API_BASE = "https:\/\/www.coinbase.com\/api\/v2"$/;"	v
+COINBASE_TOKEN_NAME_BY_ADDRESS	mev_inspect/coinbase.py	/^COINBASE_TOKEN_NAME_BY_ADDRESS = {$/;"	v
+COINBASE_TOKEN_NAME_BY_ADDRESS	mev_inspect/prices.py	/^COINBASE_TOKEN_NAME_BY_ADDRESS = {$/;"	v
+RPC_URL_ENV	cli.py	/^RPC_URL_ENV = "RPC_URL"$/;"	v
+SUPPORTED_TOKENS	mev_inspect/prices.py	/^SUPPORTED_TOKENS = COINBASE_TOKEN_NAME_BY_ADDRESS.keys()$/;"	v
+arbitrages	plot.py	/^arbitrages = arbitrages.merge(right=blocks)$/;"	v
+arbitrages	plot.py	/^arbitrages = arbitrages.sort_values('block_number')$/;"	v
+arbitrages	plot.py	/^arbitrages = pd.read_csv('arbitrages.csv')$/;"	v
+ax	plot.py	/^ax = sns.lineplot($/;"	v
+backfill	backfill.py	/^def backfill(after_block: int, before_block: int, n_workers: int):$/;"	f
+bins	plot.py	/^    bins=100,$/;"	v
+blocks	plot.py	/^blocks = pd.read_csv('blocks.csv')$/;"	v
+case_sensitive	cli.py	/^                      case_sensitive=False),$/;"	v
+cli	cli.py	/^def cli():$/;"	f
+coins	plot.py	/^coins = {$/;"	v
+convert_str_to_enum	cli.py	/^def convert_str_to_enum(type: str) -> RPCType:$/;"	f
+data	plot.py	/^    data=arbitrages,$/;"	v
+default	cli.py	/^    default=5,$/;"	v
+default	cli.py	/^    default=RPCType.parity.name,$/;"	v
+fetch_all_prices	cli.py	/^async def fetch_all_prices():$/;"	f
+fetch_all_supported_prices	mev_inspect/prices.py	/^async def fetch_all_supported_prices() -> List[Price]:$/;"	f
+fetch_block_command	cli.py	/^async def fetch_block_command(block_number: int, rpc: str):$/;"	f
+fetch_coinbase_prices	mev_inspect/coinbase.py	/^async def fetch_coinbase_prices(token_address: str) -> CoinbasePrices:$/;"	f
+fill_under_lines	plot.py	/^def fill_under_lines(ax=None, alpha=.2, **kwargs):$/;"	f
+get_block_after_before_chunks	backfill.py	/^def get_block_after_before_chunks($/;"	f
+get_rpc_url	cli.py	/^def get_rpc_url() -> str:$/;"	f
+geth	test.py	/^geth = True$/;"	v
+help	cli.py	/^    help="maximum number of concurrent connections",$/;"	v
+hue	plot.py	/^    hue='account_address',$/;"	v
+inspect_block_command	cli.py	/^async def inspect_block_command(block_number: int, rpc: str, type: str):$/;"	f
+inspect_db_session	test.py	/^inspect_db_session = get_inspect_session()$/;"	v
+inspect_many_blocks_command	cli.py	/^async def inspect_many_blocks_command($/;"	f
+inspect_next_block	listener.py	/^async def inspect_next_block($/;"	f
+inspector	test.py	/^inspector = MEVInspector(rpc, inspect_db_session, trace_db_session, geth)$/;"	v
+labels	plot.py	/^labels = [datetime.fromtimestamp(ts).strftime("%m %d") for ts in plt.xticks()[0]]$/;"	v
+linewidth	plot.py	/^    linewidth=0.0,$/;"	v
+linewidth	plot.py	/^    linewidth=0.1,$/;"	v
+logger	cli.py	/^logger = logging.getLogger(__name__)$/;"	v
+logger	listener.py	/^logger = logging.getLogger(__name__)$/;"	v
+logger	loop.py	/^logger = logging.getLogger(__name__)$/;"	v
+main	backfill.py	/^def main():$/;"	f
+main	test.py	/^async def main():$/;"	f
+multiple	plot.py	/^    multiple="stack")$/;"	v
+palette	plot.py	/^    palette="crest")$/;"	v
+ping_healthcheck_url	listener.py	/^async def ping_healthcheck_url(url):$/;"	f
+profit_token_addresses	plot.py	/^profit_token_addresses = set(arbitrages['profit_token_address'].unique())$/;"	v
+rpc	test.py	/^rpc = "http:\/\/128.59.19.217:9991"$/;"	v
+run	listener.py	/^async def run():$/;"	f
+run	loop.py	/^def run():$/;"	f
+trace_db_session	test.py	/^trace_db_session = get_trace_session()$/;"	v
+type	cli.py	/^    type=click.Choice(list(map(lambda x: x.name, RPCType)),$/;"	v
+type	cli.py	/^    type=int,$/;"	v
+weights	plot.py	/^    weights='profit_amount_usd',$/;"	v
+x	plot.py	/^    x='block_timestamp',$/;"	v
+y	plot.py	/^    y='cum_profit_amount',$/;"	v

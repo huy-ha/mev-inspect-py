@@ -1,0 +1,1713 @@
+<!DOCTYPE html>
+<!-- saved from url=(0030)https://explore.flashbots.net/ -->
+<html lang="en"
+  style="--ready:true; --blue1:#e6f7ff; --blue2:#BAE7FF; --blue3:#91D5FF; --blue4:#69C0FF; --blue5:#40A9FF; --blue6:#1890FF; --blue7:#096DD9; --blue8:#0050B3; --blue9:#003A8C; --blue10:#002766; --gray1:#FFFFFF; --gray2:#FAFAFA; --gray3:#F5F5F5; --gray4:#E8E8E8; --gray5:#D9D9D9; --gray6:#BFBFBF; --gray7:#8C8C8C; --gray8:#595959; --gray9:#262626; --gray10:#000000; --red1:#FFF1F0; --red2:#FFCCC7; --red3:#FFA39E; --red4:#FF7875; --red5:#FF4D4F; --red6:#F5222D; --red7:#CF1322; --red8:#A8071A; --red9:#820014; --red10:#5C0011; --volcano1:#FFF2E8; --volcano2:#FFD8BF; --volcano3:#FFBB96; --volcano4:#FF9C6E; --volcano5:#FF7A45; --volcano6:#FA541C; --volcano7:#D4380D; --volcano8:#AD2102; --volcano9:#871400; --volcano10:#610B00; --orange1:#FFF7E6; --orange2:#FFE7BA; --orange3:#FFD591; --orange4:#FFC069; --orange5:#FFA940; --orange6:#FA8C16; --orange7:#D46B08; --orange8:#AD4E00; --orange9:#873800; --orange10:#612500; --gold1:#FFFBE6; --gold2:#FFF1B8; --gold3:#FFE58F; --gold4:#FFD666; --gold5:#FFC53D; --gold6:#FAAD14; --gold7:#D48806; --gold8:#AD6800; --gold9:#874D00; --gold10:#613400; --yellow1:#FEFFE6; --yellow2:#FFFFB8; --yellow3:#FFFB8F; --yellow4:#FFF566; --yellow5:#FFEC3D; --yellow6:#FADB14; --yellow7:#D4B106; --yellow8:#AD8B00; --yellow9:#876800; --yellow10:#614700; --lime1:#FCFFE6; --lime2:#F4FFB8; --lime3:#EAFF8F; --lime4:#D3F261; --lime5:#BAE637; --lime6:#A0D911; --lime7:#7CB305; --lime8:#5B8C00; --lime9:#3F6600; --lime10:#254000; --green1:#F6FFED; --green2:#D9F7BE; --green3:#B7EB8F; --green4:#95DE64; --green5:#73D13D; --green6:#52C41A; --green7:#389E0D; --green8:#237804; --green9:#135200; --green10:#092B00; --cyan1:#E6FFFB; --cyan2:#B5F5EC; --cyan3:#87E8DE; --cyan4:#5CDBD3; --cyan5:#36CFC9; --cyan6:#13C2C2; --cyan7:#08979C; --cyan8:#006D75; --cyan9:#00474F; --cyan10:#002329; --geekblue1:#F0F5FF; --geekblue2:#D6E4FF; --geekblue3:#ADC6FF; --geekblue4:#85A5FF; --geekblue5:#597EF7; --geekblue6:#2F54EB; --geekblue7:#1D39C4; --geekblue8:#10239E; --geekblue9:#061178; --geekblue10:#030852; --purple1:#F9F0FF; --purple2:#EFDBFF; --purple3:#D3ADF7; --purple4:#B37FEB; --purple5:#9254DE; --purple6:#722ED1; --purple7:#531DAB; --purple8:#391085; --purple9:#22075E; --purple10:#120338; --magenta1:#FFF0F6; --magenta2:#FFD6E7; --magenta3:#FFADD2; --magenta4:#FF85C0; --magenta5:#F759AB; --magenta6:#EB2F96; --magenta7:#C41D7F; --magenta8:#9E1068; --magenta9:#780650; --magenta10:#520339; --generalSpacing:8px; --primaryMain:#509ee3; --secondaryMain:#74838f; --successMain:#88BF4D; --commonBlackMain:#291F1E; --commonWhiteMain:#EBFAFF; --gold:#f9d45c; --black:#000000; --white:#ffffff; --gray:#C4C4C4; --border-gray:#E5E5E5; --turquoise:#E0F4F4; --red:#fa1e0e;">
+
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <link rel="icon" href="https://explore.flashbots.net/favicon.ico">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <meta name="description" content="MEV Explore">
+  <link rel="manifest" href="https://explore.flashbots.net/site.webmanifest">
+  <link rel="manifest" href="https://explore.flashbots.net/manifest.json">
+  <title>MEV Explore</title>
+  <link href="./MEV Explore_files/main.bf7be8a5.chunk.css" rel="stylesheet">
+  <style type="text/css">
+    /* http://meyerweb.com/eric/tools/css/reset/
+   v5.0.1 | 20191019
+   License: none (public domain)
+*/
+
+    html,
+    body,
+    div,
+    span,
+    applet,
+    object,
+    iframe,
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6,
+    p,
+    blockquote,
+    pre,
+    a,
+    abbr,
+    acronym,
+    address,
+    big,
+    cite,
+    code,
+    del,
+    dfn,
+    em,
+    img,
+    ins,
+    kbd,
+    q,
+    s,
+    samp,
+    small,
+    strike,
+    strong,
+    sub,
+    sup,
+    tt,
+    var,
+    b,
+    u,
+    i,
+    center,
+    dl,
+    dt,
+    dd,
+    menu,
+    ol,
+    ul,
+    li,
+    fieldset,
+    form,
+    label,
+    legend,
+    table,
+    caption,
+    tbody,
+    tfoot,
+    thead,
+    tr,
+    th,
+    td,
+    article,
+    aside,
+    canvas,
+    details,
+    embed,
+    figure,
+    figcaption,
+    footer,
+    header,
+    hgroup,
+    main,
+    menu,
+    nav,
+    output,
+    ruby,
+    section,
+    summary,
+    time,
+    mark,
+    audio,
+    video {
+      margin: 0;
+      padding: 0;
+      border: 0;
+      font-size: 100%;
+      font: inherit;
+      vertical-align: baseline;
+    }
+
+    /* HTML5 display-role reset for older browsers */
+    article,
+    aside,
+    details,
+    figcaption,
+    figure,
+    footer,
+    header,
+    hgroup,
+    main,
+    menu,
+    nav,
+    section {
+      display: block;
+    }
+
+    /* HTML5 hidden-attribute fix for newer browsers */
+    *[hidden] {
+      display: none;
+    }
+
+    body {
+      line-height: 1;
+    }
+
+    menu,
+    ol,
+    ul {
+      list-style: none;
+    }
+
+    blockquote,
+    q {
+      quotes: none;
+    }
+
+    blockquote:before,
+    blockquote:after,
+    q:before,
+    q:after {
+      content: '';
+      content: none;
+    }
+
+    table {
+      border-collapse: collapse;
+      border-spacing: 0;
+    }
+  </style>
+  <style type="text/css">
+    [data-simplebar] {
+      position: relative;
+      flex-direction: column;
+      flex-wrap: wrap;
+      justify-content: flex-start;
+      align-content: flex-start;
+      align-items: flex-start
+    }
+
+    .simplebar-wrapper {
+      overflow: hidden;
+      width: inherit;
+      height: inherit;
+      max-width: inherit;
+      max-height: inherit
+    }
+
+    .simplebar-mask {
+      direction: inherit;
+      position: absolute;
+      overflow: hidden;
+      padding: 0;
+      margin: 0;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      right: 0;
+      width: auto !important;
+      height: auto !important;
+      z-index: 0
+    }
+
+    .simplebar-offset {
+      direction: inherit !important;
+      box-sizing: inherit !important;
+      resize: none !important;
+      position: absolute;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      right: 0;
+      padding: 0;
+      margin: 0;
+      -webkit-overflow-scrolling: touch
+    }
+
+    .simplebar-content-wrapper {
+      direction: inherit;
+      box-sizing: border-box !important;
+      position: relative;
+      display: block;
+      height: 100%;
+      width: auto;
+      visibility: visible;
+      overflow: auto;
+      max-width: 100%;
+      max-height: 100%
+    }
+
+    .simplebar-content:after,
+    .simplebar-content:before {
+      content: ' ';
+      display: table
+    }
+
+    .simplebar-placeholder {
+      max-height: 100%;
+      max-width: 100%;
+      width: 100%;
+      pointer-events: none
+    }
+
+    .simplebar-height-auto-observer-wrapper {
+      box-sizing: inherit !important;
+      height: 100%;
+      width: 100%;
+      max-width: 1px;
+      position: relative;
+      float: left;
+      max-height: 1px;
+      overflow: hidden;
+      z-index: -1;
+      padding: 0;
+      margin: 0;
+      pointer-events: none;
+      flex-grow: inherit;
+      flex-shrink: 0;
+      flex-basis: 0
+    }
+
+    .simplebar-height-auto-observer {
+      box-sizing: inherit;
+      display: block;
+      opacity: 0;
+      position: absolute;
+      top: 0;
+      left: 0;
+      height: 1000%;
+      width: 1000%;
+      min-height: 1px;
+      min-width: 1px;
+      overflow: hidden;
+      pointer-events: none;
+      z-index: -1
+    }
+
+    .simplebar-track {
+      z-index: 1;
+      position: absolute;
+      right: 0;
+      bottom: 0;
+      pointer-events: none;
+      overflow: hidden
+    }
+
+    [data-simplebar].simplebar-dragging .simplebar-content {
+      pointer-events: none;
+      user-select: none;
+      -webkit-user-select: none
+    }
+
+    [data-simplebar].simplebar-dragging .simplebar-track {
+      pointer-events: all
+    }
+
+    .simplebar-scrollbar {
+      position: absolute;
+      right: 2px;
+      width: 7px;
+      min-height: 10px
+    }
+
+    .simplebar-scrollbar:before {
+      position: absolute;
+      content: '';
+      background: #000;
+      border-radius: 7px;
+      left: 0;
+      right: 0;
+      opacity: 0;
+      transition: opacity .2s linear
+    }
+
+    .simplebar-track .simplebar-scrollbar.simplebar-visible:before {
+      opacity: .5;
+      transition: opacity 0s linear
+    }
+
+    .simplebar-track.simplebar-vertical {
+      top: 0;
+      width: 11px
+    }
+
+    .simplebar-track.simplebar-vertical .simplebar-scrollbar:before {
+      top: 2px;
+      bottom: 2px
+    }
+
+    .simplebar-track.simplebar-horizontal {
+      left: 0;
+      height: 11px
+    }
+
+    .simplebar-track.simplebar-horizontal .simplebar-scrollbar:before {
+      height: 100%;
+      left: 2px;
+      right: 2px
+    }
+
+    .simplebar-track.simplebar-horizontal .simplebar-scrollbar {
+      right: auto;
+      left: 0;
+      top: 2px;
+      height: 7px;
+      min-height: 0;
+      min-width: 10px;
+      width: auto
+    }
+
+    [data-simplebar-direction=rtl] .simplebar-track.simplebar-vertical {
+      right: auto;
+      left: 0
+    }
+
+    .hs-dummy-scrollbar-size {
+      direction: rtl;
+      position: fixed;
+      opacity: 0;
+      visibility: hidden;
+      height: 500px;
+      width: 500px;
+      overflow-y: hidden;
+      overflow-x: scroll
+    }
+  </style>
+  <style type="text/css">
+    /*! normalize.css v8.0.1 | MIT License | github.com/necolas/normalize.css */
+
+    /* Document
+   ========================================================================== */
+
+    /**
+ * 1. Correct the line height in all browsers.
+ * 2. Prevent adjustments of font size after orientation changes in iOS.
+ */
+
+    html {
+      line-height: 1.15;
+      /* 1 */
+      -webkit-text-size-adjust: 100%;
+      /* 2 */
+    }
+
+    /* Sections
+   ========================================================================== */
+
+    /**
+ * Remove the margin in all browsers.
+ */
+
+    body {
+      margin: 0;
+    }
+
+    /**
+ * Render the `main` element consistently in IE.
+ */
+
+    main {
+      display: block;
+    }
+
+    /**
+ * Correct the font size and margin on `h1` elements within `section` and
+ * `article` contexts in Chrome, Firefox, and Safari.
+ */
+
+    h1 {
+      font-size: 2em;
+      margin: 0.67em 0;
+    }
+
+    /* Grouping content
+   ========================================================================== */
+
+    /**
+ * 1. Add the correct box sizing in Firefox.
+ * 2. Show the overflow in Edge and IE.
+ */
+
+    hr {
+      box-sizing: content-box;
+      /* 1 */
+      height: 0;
+      /* 1 */
+      overflow: visible;
+      /* 2 */
+    }
+
+    /**
+ * 1. Correct the inheritance and scaling of font size in all browsers.
+ * 2. Correct the odd `em` font sizing in all browsers.
+ */
+
+    pre {
+      font-family: monospace, monospace;
+      /* 1 */
+      font-size: 1em;
+      /* 2 */
+    }
+
+    /* Text-level semantics
+   ========================================================================== */
+
+    /**
+ * Remove the gray background on active links in IE 10.
+ */
+
+    a {
+      background-color: transparent;
+    }
+
+    /**
+ * 1. Remove the bottom border in Chrome 57-
+ * 2. Add the correct text decoration in Chrome, Edge, IE, Opera, and Safari.
+ */
+
+    abbr[title] {
+      border-bottom: none;
+      /* 1 */
+      text-decoration: underline;
+      /* 2 */
+      text-decoration: underline dotted;
+      /* 2 */
+    }
+
+    /**
+ * Add the correct font weight in Chrome, Edge, and Safari.
+ */
+
+    b,
+    strong {
+      font-weight: bolder;
+    }
+
+    /**
+ * 1. Correct the inheritance and scaling of font size in all browsers.
+ * 2. Correct the odd `em` font sizing in all browsers.
+ */
+
+    code,
+    kbd,
+    samp {
+      font-family: monospace, monospace;
+      /* 1 */
+      font-size: 1em;
+      /* 2 */
+    }
+
+    /**
+ * Add the correct font size in all browsers.
+ */
+
+    small {
+      font-size: 80%;
+    }
+
+    /**
+ * Prevent `sub` and `sup` elements from affecting the line height in
+ * all browsers.
+ */
+
+    sub,
+    sup {
+      font-size: 75%;
+      line-height: 0;
+      position: relative;
+      vertical-align: baseline;
+    }
+
+    sub {
+      bottom: -0.25em;
+    }
+
+    sup {
+      top: -0.5em;
+    }
+
+    /* Embedded content
+   ========================================================================== */
+
+    /**
+ * Remove the border on images inside links in IE 10.
+ */
+
+    img {
+      border-style: none;
+    }
+
+    /* Forms
+   ========================================================================== */
+
+    /**
+ * 1. Change the font styles in all browsers.
+ * 2. Remove the margin in Firefox and Safari.
+ */
+
+    button,
+    input,
+    optgroup,
+    select,
+    textarea {
+      font-family: inherit;
+      /* 1 */
+      font-size: 100%;
+      /* 1 */
+      line-height: 1.15;
+      /* 1 */
+      margin: 0;
+      /* 2 */
+    }
+
+    /**
+ * Show the overflow in IE.
+ * 1. Show the overflow in Edge.
+ */
+
+    button,
+    input {
+      /* 1 */
+      overflow: visible;
+    }
+
+    /**
+ * Remove the inheritance of text transform in Edge, Firefox, and IE.
+ * 1. Remove the inheritance of text transform in Firefox.
+ */
+
+    button,
+    select {
+      /* 1 */
+      text-transform: none;
+    }
+
+    /**
+ * Correct the inability to style clickable types in iOS and Safari.
+ */
+
+    button,
+    [type="button"],
+    [type="reset"],
+    [type="submit"] {
+      -webkit-appearance: button;
+    }
+
+    /**
+ * Remove the inner border and padding in Firefox.
+ */
+
+    button::-moz-focus-inner,
+    [type="button"]::-moz-focus-inner,
+    [type="reset"]::-moz-focus-inner,
+    [type="submit"]::-moz-focus-inner {
+      border-style: none;
+      padding: 0;
+    }
+
+    /**
+ * Restore the focus styles unset by the previous rule.
+ */
+
+    button:-moz-focusring,
+    [type="button"]:-moz-focusring,
+    [type="reset"]:-moz-focusring,
+    [type="submit"]:-moz-focusring {
+      outline: 1px dotted ButtonText;
+    }
+
+    /**
+ * Correct the padding in Firefox.
+ */
+
+    fieldset {
+      padding: 0.35em 0.75em 0.625em;
+    }
+
+    /**
+ * 1. Correct the text wrapping in Edge and IE.
+ * 2. Correct the color inheritance from `fieldset` elements in IE.
+ * 3. Remove the padding so developers are not caught out when they zero out
+ *    `fieldset` elements in all browsers.
+ */
+
+    legend {
+      box-sizing: border-box;
+      /* 1 */
+      color: inherit;
+      /* 2 */
+      display: table;
+      /* 1 */
+      max-width: 100%;
+      /* 1 */
+      padding: 0;
+      /* 3 */
+      white-space: normal;
+      /* 1 */
+    }
+
+    /**
+ * Add the correct vertical alignment in Chrome, Firefox, and Opera.
+ */
+
+    progress {
+      vertical-align: baseline;
+    }
+
+    /**
+ * Remove the default vertical scrollbar in IE 10+.
+ */
+
+    textarea {
+      overflow: auto;
+    }
+
+    /**
+ * 1. Add the correct box sizing in IE 10.
+ * 2. Remove the padding in IE 10.
+ */
+
+    [type="checkbox"],
+    [type="radio"] {
+      box-sizing: border-box;
+      /* 1 */
+      padding: 0;
+      /* 2 */
+    }
+
+    /**
+ * Correct the cursor style of increment and decrement buttons in Chrome.
+ */
+
+    [type="number"]::-webkit-inner-spin-button,
+    [type="number"]::-webkit-outer-spin-button {
+      height: auto;
+    }
+
+    /**
+ * 1. Correct the odd appearance in Chrome and Safari.
+ * 2. Correct the outline style in Safari.
+ */
+
+    [type="search"] {
+      -webkit-appearance: textfield;
+      /* 1 */
+      outline-offset: -2px;
+      /* 2 */
+    }
+
+    /**
+ * Remove the inner padding in Chrome and Safari on macOS.
+ */
+
+    [type="search"]::-webkit-search-decoration {
+      -webkit-appearance: none;
+    }
+
+    /**
+ * 1. Correct the inability to style clickable types in iOS and Safari.
+ * 2. Change font properties to `inherit` in Safari.
+ */
+
+    ::-webkit-file-upload-button {
+      -webkit-appearance: button;
+      /* 1 */
+      font: inherit;
+      /* 2 */
+    }
+
+    /* Interactive
+   ========================================================================== */
+
+    /*
+ * Add the correct display in Edge, IE 10+, and Firefox.
+ */
+
+    details {
+      display: block;
+    }
+
+    /*
+ * Add the correct display in all browsers.
+ */
+
+    summary {
+      display: list-item;
+    }
+
+    /* Misc
+   ========================================================================== */
+
+    /**
+ * Add the correct display in IE 10+.
+ */
+
+    template {
+      display: none;
+    }
+
+    /**
+ * Add the correct display in IE 10.
+ */
+
+    [hidden] {
+      display: none;
+    }
+  </style>
+  <style data-jss="" data-meta="makeStyles">
+    .jss11 {
+      margin: 0;
+      line-height: 1.4;
+    }
+
+    .jss11 sub {
+      bottom: 0;
+      font-size: 30%;
+    }
+
+    .jss11 a {
+      color: var(--primaryMain);
+    }
+
+    .jss11 ul {
+      list-style: disc;
+    }
+
+    .jss11 ol {
+      list-style: decimal;
+    }
+
+    .jss11 ol,
+    .jss11 ul {
+      margin: var(--generalSpacing) 0;
+      padding-left: calc(var(--generalSpacing) * 3);
+    }
+
+    .jss11 i,
+    .jss11 em {
+      font-style: italic;
+    }
+
+    .jss11 pre {
+      display: block;
+      padding: calc(var(--generalSpacing) * 2);
+      font-size: 85%;
+      word-break: break-all;
+      background-color: #f7f7f7;
+    }
+
+    .jss11 code {
+      color: inherit !important;
+      display: inline;
+      overflow: visible;
+      max-width: auto;
+      word-wrap: normal;
+      border-radius: 3px;
+      background-color: whitesmoke;
+    }
+
+    .jss11 p {
+      padding: var(--generalSpacing) 0;
+    }
+
+    .jss12 {
+      margin: var(--generalSpacing) 0 calc(var(--generalSpacing) * 2);
+      font-size: 38px;
+      font-weight: 300;
+      line-height: 46px;
+    }
+
+    .jss13 {
+      margin: var(--generalSpacing) 0 calc(var(--generalSpacing) * 1.5);
+      font-size: 22px;
+      font-weight: 600;
+      line-height: 38px;
+    }
+
+    .jss14 {
+      margin: calc(var(--generalSpacing) * 2) 0 0;
+      font-size: 18px;
+      font-weight: 400;
+      line-height: 28px;
+    }
+
+    .jss15 {
+      font-size: 20px;
+      font-weight: 400;
+      line-height: 28px;
+    }
+
+    .jss16 {
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 24px;
+    }
+
+    .jss17 {
+      font-size: 30px;
+      font-weight: 400;
+      line-height: 46px;
+    }
+
+    .jss18 {
+      font-size: 24px;
+      font-weight: 400;
+      line-height: 32px;
+    }
+
+    .jss19 {
+      font-size: 24px;
+      font-weight: 400;
+      line-height: 32px;
+    }
+
+    .jss20 {
+      padding: var(--generalSpacing) 0;
+      font-size: 14px;
+      font-weight: 400;
+      line-height: 22px;
+    }
+
+    @media (max-width:599.95px) {
+      .jss20 {
+        font-size: 16px;
+        line-height: 24px;
+      }
+    }
+
+    .jss21 {
+      font-size: 12px;
+      font-weight: 400;
+      line-height: 20px;
+    }
+
+    @media (max-width:599.95px) {
+      .jss21 {
+        font-size: 14px;
+        line-height: 22px;
+      }
+    }
+
+    .jss22 {
+      font-size: 12px;
+      font-weight: 400;
+      line-height: 20px;
+    }
+
+    .jss23 {
+      font-size: 14px;
+      font-weight: 400;
+      line-height: 22px;
+    }
+  </style>
+  <style data-jss="" data-meta="makeStyles">
+    .jss45 {
+      border: none;
+      cursor: pointer;
+      display: flex;
+      outline: none;
+      font-size: 14px;
+      text-align: center;
+      align-items: center;
+      font-weight: 400;
+      line-height: 22px;
+      border-radius: 2px;
+      justify-content: center;
+      text-decoration: none;
+      transition-duration: 200ms;
+    }
+
+    .jss45 svg {
+      margin: 0px 4px 0;
+      transition-duration: 200ms;
+    }
+
+    .jss45.large {
+      padding: 8px 16px;
+    }
+
+    .jss45.medium {
+      padding: 4.8px 16px;
+    }
+
+    .jss45.small {
+      padding: 1px 8px;
+    }
+
+    .jss46 {
+      color: var(--black);
+      background-color: var(--turquoise);
+    }
+
+    .jss46 svg {
+      fill: var(--commonWhiteMain);
+    }
+
+    .jss46:hover {
+      background-color: var(--gray);
+    }
+
+    .jss46:focus {
+      background-color: var(--gray);
+    }
+
+    .jss46:active {
+      background-color: var(--gray);
+    }
+
+    .jss47 {
+      color: var(--black);
+      border: 1px solid -;
+      background-color: var(--white);
+    }
+
+    .jss47 svg {
+      fill: a;
+    }
+
+    .jss47:hover {
+      color: var(--blue5);
+      border-color: var(--blue5);
+    }
+
+    .jss47:focus {
+      color: var(--blue5);
+      border-color: var(--blue5);
+    }
+
+    .jss47:active {
+      color: var(--blue7);
+      border-color: var(--blue7);
+    }
+
+    .jss47:active svg {
+      fill: var(--blue7);
+    }
+
+    .jss47:focus svg {
+      fill: var(--blue5);
+    }
+
+    .jss47:hover svg {
+      fill: var(--blue5);
+    }
+
+    .jss48 {
+      color: a;
+      border: 1px dashed -;
+      background-color: var(--commonWhiteMain);
+    }
+
+    .jss48 svg {
+      fill: a;
+    }
+
+    .jss48:hover {
+      color: var(--blue5);
+      border-color: var(--blue5);
+    }
+
+    .jss48:focus {
+      color: var(--blue5);
+      border-color: var(--blue5);
+    }
+
+    .jss48:active {
+      color: var(--blue7);
+      border-color: var(--blue7);
+    }
+
+    .jss48:active svg {
+      fill: var(--blue7);
+    }
+
+    .jss48:focus svg {
+      fill: var(--blue5);
+    }
+
+    .jss48:hover svg {
+      fill: var(--blue5);
+    }
+
+    .jss49 {
+      color: var(--commonWhiteMain);
+      border: 1px solid transparent;
+      background-color: -;
+    }
+
+    .jss49 svg {
+      fill: var(--commonWhiteMain);
+    }
+
+    .jss49:hover {
+      background-color: -;
+    }
+
+    .jss49:focus {
+      background-color: -;
+    }
+
+    .jss49:active {
+      background-color: e;
+    }
+
+    .jss50 {
+      width: 100%;
+    }
+
+    .jss51 {
+      padding: 0;
+      position: relative;
+      border-radius: 50%;
+    }
+
+    .jss51>* {
+      top: 50%;
+      left: 50%;
+      position: absolute;
+      transform: translate(-50%, -50%);
+    }
+
+    .jss51 svg {
+      margin: 0;
+    }
+
+    .jss51.large {
+      width: 40px;
+      height: 40px;
+    }
+
+    .jss51.medium {
+      width: 32px;
+      height: 32px;
+    }
+
+    .jss51.small {
+      width: 24px;
+      height: 24px;
+    }
+
+    .jss51.small svg {
+      width: 16px;
+      height: 16px;
+    }
+
+    .jss51.medium svg {
+      width: 18px;
+      height: 18px;
+    }
+
+    .jss51.large svg {
+      width: 20px;
+      height: 20px;
+    }
+
+    .jss52 {
+      color: g !important;
+      cursor: initial;
+      border-color: - !important;
+      background-color: ( !important;
+      }
+
+      .jss52 svg {
+        fill: g !important;
+      }
+
+      .jss52:hover {
+        color: g;
+        border-color: -;
+        background-color: (;
+        }
+
+        .jss52:hover svg {
+          fill: g !important;
+        }
+  </style>
+  <style data-jss="" data-meta="makeStyles">
+    :root {
+      --red: #fa1e0e;
+      --gold: #f9d45c;
+      --gray: #C4C4C4;
+      --red1: #FFF1F0;
+      --red2: #FFCCC7;
+      --red3: #FFA39E;
+      --red4: #FF7875;
+      --red5: #FF4D4F;
+      --red6: #F5222D;
+      --red7: #CF1322;
+      --red8: #A8071A;
+      --red9: #820014;
+      --black: #000000;
+      --blue1: #e6f7ff;
+      --blue2: #BAE7FF;
+      --blue3: #91D5FF;
+      --blue4: #69C0FF;
+      --blue5: #40A9FF;
+      --blue6: #1890FF;
+      --blue7: #096DD9;
+      --blue8: #0050B3;
+      --blue9: #003A8C;
+      --cyan1: #E6FFFB;
+      --cyan2: #B5F5EC;
+      --cyan3: #87E8DE;
+      --cyan4: #5CDBD3;
+      --cyan5: #36CFC9;
+      --cyan6: #13C2C2;
+      --cyan7: #08979C;
+      --cyan8: #006D75;
+      --cyan9: #00474F;
+      --gold1: #FFFBE6;
+      --gold2: #FFF1B8;
+      --gold3: #FFE58F;
+      --gold4: #FFD666;
+      --gold5: #FFC53D;
+      --gold6: #FAAD14;
+      --gold7: #D48806;
+      --gold8: #AD6800;
+      --gold9: #874D00;
+      --gray1: #FFFFFF;
+      --gray2: #FAFAFA;
+      --gray3: #F5F5F5;
+      --gray4: #E8E8E8;
+      --gray5: #D9D9D9;
+      --gray6: #BFBFBF;
+      --gray7: #8C8C8C;
+      --gray8: #595959;
+      --gray9: #262626;
+      --lime1: #FCFFE6;
+      --lime2: #F4FFB8;
+      --lime3: #EAFF8F;
+      --lime4: #D3F261;
+      --lime5: #BAE637;
+      --lime6: #A0D911;
+      --lime7: #7CB305;
+      --lime8: #5B8C00;
+      --lime9: #3F6600;
+      --ready: true;
+      --red10: #5C0011;
+      --white: #ffffff;
+      --blue10: #002766;
+      --cyan10: #002329;
+      --gold10: #613400;
+      --gray10: #000000;
+      --green1: #F6FFED;
+      --green2: #D9F7BE;
+      --green3: #B7EB8F;
+      --green4: #95DE64;
+      --green5: #73D13D;
+      --green6: #52C41A;
+      --green7: #389E0D;
+      --green8: #237804;
+      --green9: #135200;
+      --lime10: #254000;
+      --green10: #092B00;
+      --orange1: #FFF7E6;
+      --orange2: #FFE7BA;
+      --orange3: #FFD591;
+      --orange4: #FFC069;
+      --orange5: #FFA940;
+      --orange6: #FA8C16;
+      --orange7: #D46B08;
+      --orange8: #AD4E00;
+      --orange9: #873800;
+      --purple1: #F9F0FF;
+      --purple2: #EFDBFF;
+      --purple3: #D3ADF7;
+      --purple4: #B37FEB;
+      --purple5: #9254DE;
+      --purple6: #722ED1;
+      --purple7: #531DAB;
+      --purple8: #391085;
+      --purple9: #22075E;
+      --yellow1: #FEFFE6;
+      --yellow2: #FFFFB8;
+      --yellow3: #FFFB8F;
+      --yellow4: #FFF566;
+      --yellow5: #FFEC3D;
+      --yellow6: #FADB14;
+      --yellow7: #D4B106;
+      --yellow8: #AD8B00;
+      --yellow9: #876800;
+      --magenta1: #FFF0F6;
+      --magenta2: #FFD6E7;
+      --magenta3: #FFADD2;
+      --magenta4: #FF85C0;
+      --magenta5: #F759AB;
+      --magenta6: #EB2F96;
+      --magenta7: #C41D7F;
+      --magenta8: #9E1068;
+      --magenta9: #780650;
+      --orange10: #612500;
+      --purple10: #120338;
+      --volcano1: #FFF2E8;
+      --volcano2: #FFD8BF;
+      --volcano3: #FFBB96;
+      --volcano4: #FF9C6E;
+      --volcano5: #FF7A45;
+      --volcano6: #FA541C;
+      --volcano7: #D4380D;
+      --volcano8: #AD2102;
+      --volcano9: #871400;
+      --yellow10: #614700;
+      --geekblue1: #F0F5FF;
+      --geekblue2: #D6E4FF;
+      --geekblue3: #ADC6FF;
+      --geekblue4: #85A5FF;
+      --geekblue5: #597EF7;
+      --geekblue6: #2F54EB;
+      --geekblue7: #1D39C4;
+      --geekblue8: #10239E;
+      --geekblue9: #061178;
+      --magenta10: #520339;
+      --turquoise: #E0F4F4;
+      --volcano10: #610B00;
+      --geekblue10: #030852;
+      --border-gray: #E5E5E5;
+      --primaryMain: #509ee3;
+      --successMain: #88BF4D;
+      --secondaryMain: #74838f;
+      --generalSpacing: 8px;
+      --commonBlackMain: #291F1E;
+      --commonWhiteMain: #EBFAFF;
+    }
+
+    html {
+      box-sizing: border-box;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    *,
+    *:before,
+    *:after {
+      box-sizing: inherit;
+    }
+
+    strong,
+    b {
+      font-weight: 700;
+    }
+
+    body {
+      color: var(--gray10);
+      font-size: 12px;
+      font-family: "Lato", sans-serif;
+      font-weight: 400;
+      line-height: 20px;
+      background-color: var(--gray1);
+    }
+
+    @media (max-width:599.95px) {
+      body {
+        font-size: 14px;
+        line-height: 22px;
+      }
+    }
+
+    body @media print {
+      background-color: var(--gray1);
+    }
+
+    a {
+      color: var(--gray10);
+      outline: none;
+      text-decoration: underline;
+    }
+  </style>
+  <style data-jss="" data-meta="makeStyles">
+    .jss42 {
+      left: 0;
+      width: 100%;
+      bottom: 0;
+      height: 100%;
+      display: flex;
+      opacity: 0;
+      z-index: 2500;
+      position: fixed;
+      max-height: 100%;
+      visibility: hidden;
+      flex-direction: column;
+      transition-duration: 200ms;
+      transition-property: opacity;
+      border-bottom-left-radius: 0;
+      border-bottom-right-radius: 0;
+    }
+
+    .jss42:before {
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      content: '';
+      display: block;
+      opacity: 0.4;
+      z-index: 0;
+      position: absolute;
+      background-color: var(--commonBlackMain);
+      transition-duration: 200ms;
+    }
+
+    .jss42>* {
+      opacity: 0;
+      visibility: hidden;
+      transition-duration: 200ms;
+    }
+
+    .jss42.active {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .jss42.active>* {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .jss42.closable:before {
+      cursor: pointer;
+    }
+
+    .jss43 {
+      top: 50%;
+      left: 50%;
+      display: flex;
+      position: absolute;
+      flex-grow: 1;
+      min-width: 30px;
+      transform: translate(-50%, -50%);
+      min-height: 30px;
+      border-radius: 4;
+      flex-direction: column;
+      background-color: var(--commonWhiteMain);
+    }
+
+    .jss43.xs {
+      width: calc(100% - 16px);
+      max-width: 0;
+    }
+
+    .jss43.sm {
+      width: calc(100% - 16px);
+      max-width: 600px;
+    }
+
+    .jss43.md {
+      width: calc(100% - 16px);
+      max-width: 960px;
+    }
+
+    .jss43.lg {
+      width: calc(100% - 16px);
+      max-width: 1280px;
+    }
+
+    .jss43.xl {
+      width: calc(100% - 16px);
+      max-width: 1280px;
+    }
+
+    .jss44 {
+      top: 0;
+      width: 25px;
+      cursor: pointer;
+      height: 25px;
+      display: block;
+      position: absolute;
+      border-radius: 50%;
+      background-color: var(--commonWhiteMain);
+    }
+
+    .jss44 svg {
+      width: 15px;
+      height: 15px;
+    }
+
+    .jss44.right {
+      right: 0;
+      transform: translate(50%, -50%);
+    }
+
+    .jss44.left {
+      left: 0;
+      transform: translate(-50%, -50%);
+    }
+
+    .jss44.none {
+      display: none;
+    }
+  </style>
+  <style data-jss="" data-meta="makeStyles">
+    .jss31 {
+      padding: 8px 16px 24px 16px;
+      min-height: calc(100vh - 100px);
+    }
+
+    .jss32 {
+      display: grid;
+      row-gap: 8px;
+      column-gap: 8px;
+      min-height: calc(100vh - 100px);
+      grid-auto-rows: auto;
+      grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+    }
+
+    @media (min-width:600px) {
+      .jss32 {
+        grid-auto-rows: minmax(20vh, auto);
+      }
+    }
+
+    .jss34 {
+      margin-top: 24px;
+    }
+
+    .jss35 {
+      display: flex;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+      flex-direction: row;
+      justify-content: flex-start;
+    }
+
+    @media (max-width:599.95px) {
+      .jss35 {
+        justify-content: space-between;
+      }
+    }
+
+    .jss35>* {
+      margin: 0 8px;
+    }
+
+    .jss36 {
+      display: none;
+      opacity: 0;
+      min-height: 300px;
+      visibility: hidden;
+    }
+
+    .jss36.active {
+      display: block;
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .jss36 iframe {
+      min-height: 300px;
+    }
+
+    .jss37 {
+      width: 100%;
+      height: calc(100vh - 100px);
+      margin-top: 100px;
+    }
+  </style>
+  <style data-jss="" data-meta="makeStyles">
+    .jss4 {
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100px;
+      display: flex;
+      padding: 0 24px;
+      z-index: 10000;
+      position: fixed;
+      align-items: center;
+      flex-direction: row;
+      background-color: var(--black);
+    }
+
+    @media (max-width:959.95px) {
+      .jss4 {
+        padding: 0 16px;
+        justify-content: flex-start;
+      }
+    }
+
+    @media (min-width:960px) {
+      .jss4 {
+        justify-content: space-around;
+      }
+    }
+
+    .jss5 {
+      width: 45px;
+      height: 46px;
+      display: block;
+      position: relative;
+      line-height: 46px;
+    }
+
+    .jss5 img {
+      top: 50%;
+      left: 50%;
+      width: 45px;
+      height: 45px;
+      display: block;
+      position: absolute;
+      transform: translate(-50%, calc(-50% - 2px));
+    }
+
+    .jss6 {
+      color: var(--white);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      text-decoration: none;
+    }
+
+    .jss6 span {
+      margin: 0;
+      display: inline-block;
+      padding: 0;
+      font-size: 32px;
+      font-weight: 400;
+      border-bottom: none;
+      vertical-align: center;
+    }
+
+    .jss6 sub {
+      font-size: 24px;
+    }
+
+    .jss6 a {
+      color: var(--white);
+      text-decoration: none;
+    }
+
+    .jss6 a:first-child {
+      margin-right: 4px;
+    }
+
+    .jss7 {
+      top: 50%;
+      right: 16px;
+      position: absolute;
+      transform: translate(0, -50%) rotateY(180deg);
+    }
+
+    .jss7 span {
+      background-color: var(--white);
+    }
+
+    .jss8 {
+      flex: 1 1 0;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      flex-direction: row;
+      justify-content: flex-end;
+    }
+
+    .jss8>* {
+      padding: 0 40px;
+    }
+
+    .jss9 {
+      color: var(--white);
+      height: 100%;
+      display: flex;
+      font-size: 24px;
+      font-weight: 400;
+      flex-direction: column;
+      justify-content: center;
+      text-decoration: none;
+    }
+
+    .jss9.active {
+      font-weight: 700;
+    }
+
+    .jss10 {
+      cursor: pointer;
+      display: flex;
+      font-size: 24px;
+      align-items: center;
+      font-weight: 400;
+      flex-direction: row;
+      text-transform: uppercase;
+      justify-content: center;
+      text-decoration: none;
+    }
+
+    .jss10 svg {
+      width: 20px;
+      height: 20px;
+      margin-right: 8px;
+    }
+  </style>
+  <style data-jss="" data-meta="makeStyles">
+    .jss39 {
+      left: 8px;
+      color: white;
+      width: 40px;
+      bottom: 8px;
+      cursor: pointer;
+      height: 40px;
+      display: flex;
+      padding: 8px;
+      position: fixed;
+      align-items: center;
+      border-radius: 100%;
+      flex-direction: column;
+      justify-content: center;
+      background-color: var(--turquoise);
+    }
+
+    .jss39 span {
+      margin: 0;
+      padding: 0;
+      font-size: 16px;
+      font-weight: 600;
+    }
+
+    .jss40 {
+      padding: 16px 16px;
+      border-radius: 5px;
+    }
+
+    .jss41 {
+      cursor: pointer;
+      height: 50px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .jss41>* {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .jss41>* span {
+      padding: 0 8px;
+    }
+  </style>
+  <style data-jss="" data-meta="makeStyles">
+    .jss3 {
+      margin-top: 100px;
+    }
+  </style>
+</head>
+
+<body data-new-gr-c-s-check-loaded="14.1040.0" data-gr-ext-installed="" data-new-gr-c-s-loaded="14.1040.0"><noscript>You
+    need to enable JavaScript to run this app.</noscript>
+  <div id="root">
+    <div class="jss1">
+      <article class="jss2">
+        <header class="jss4">
+          <div class="jss6"><a rel="noopener noreferrer" target="_blank" href="https://github.com/flashbots/pm"
+              class="jss5"><img alt="robot emoji" src="./MEV Explore_files/Robot_Emoji_OG.06639373.png"></a><a
+              href="https://explore.flashbots.net/"><span class="jss11 jss12">MEV-Explore<sub>&nbsp;v0</sub></span></a>
+          </div>
+          <section class="jss8"><a aria-current="page" class="jss9 active"
+              href="https://explore.flashbots.net/">Dashboard</a><a class="jss9"
+              href="https://explore.flashbots.net/leaderboard">Leaderboard</a><a class="jss9"
+              href="https://explore.flashbots.net/data-metrics">Data &amp; Metrics</a><a class="jss9"
+              href="https://explore.flashbots.net/faq">FAQ</a><button class="jss45 jss10 jss47 medium"><svg
+                version="1.1" x="0px" y="0px" viewBox="0 0 1000 1000" enable-background="new 0 0 1000 1000">
+                <g>
+                  <path
+                    d="M417.2,91.8C281.5,200.6,145.8,309.5,10.1,418.4c326.6,0,653.1,0,979.7,0c-0.6-41.1,1.3-82.4-1-123.5c-6.6-38.6-48.1-42.1-79.5-39.8c-164,0-328.1,0-492.1,0C417.2,200.6,417.2,146.2,417.2,91.8z M10.1,581.6c0.6,41.1-1.3,82.4,1,123.5c6.6,38.6,48.1,42.1,79.5,39.8c164,0,328.1,0,492.1,0c0,54.4,0,108.9,0,163.3c135.7-108.9,271.4-217.7,407.1-326.6C663.3,581.6,336.7,581.6,10.1,581.6z">
+                  </path>
+                </g>
+              </svg><span>usd</span></button></section>
+        </header>
+        <section class="jss3"><iframe src="./MEV Explore_files/6103ee97-a978-4c57-b66e-44c4b1f44ba7.html" class="jss37"
+            style="display: block;"></iframe></section>
+        <div class="jss38">
+          <div class="jss39"><span aria-label="warning emoji" role="img">⚠️</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+  <script>!function (e) { function r(r) { for (var n, l, p = r[0], f = r[1], i = r[2], c = 0, s = []; c < p.length; c++)l = p[c], Object.prototype.hasOwnProperty.call(o, l) && o[l] && s.push(o[l][0]), o[l] = 0; for (n in f) Object.prototype.hasOwnProperty.call(f, n) && (e[n] = f[n]); for (a && a(r); s.length;)s.shift()(); return u.push.apply(u, i || []), t() } function t() { for (var e, r = 0; r < u.length; r++) { for (var t = u[r], n = !0, p = 1; p < t.length; p++) { var f = t[p]; 0 !== o[f] && (n = !1) } n && (u.splice(r--, 1), e = l(l.s = t[0])) } return e } var n = {}, o = { 1: 0 }, u = []; function l(r) { if (n[r]) return n[r].exports; var t = n[r] = { i: r, l: !1, exports: {} }; return e[r].call(t.exports, t, t.exports, l), t.l = !0, t.exports } l.m = e, l.c = n, l.d = function (e, r, t) { l.o(e, r) || Object.defineProperty(e, r, { enumerable: !0, get: t }) }, l.r = function (e) { "undefined" != typeof Symbol && Symbol.toStringTag && Object.defineProperty(e, Symbol.toStringTag, { value: "Module" }), Object.defineProperty(e, "__esModule", { value: !0 }) }, l.t = function (e, r) { if (1 & r && (e = l(e)), 8 & r) return e; if (4 & r && "object" == typeof e && e && e.__esModule) return e; var t = Object.create(null); if (l.r(t), Object.defineProperty(t, "default", { enumerable: !0, value: e }), 2 & r && "string" != typeof e) for (var n in e) l.d(t, n, function (r) { return e[r] }.bind(null, n)); return t }, l.n = function (e) { var r = e && e.__esModule ? function () { return e.default } : function () { return e }; return l.d(r, "a", r), r }, l.o = function (e, r) { return Object.prototype.hasOwnProperty.call(e, r) }, l.p = "/"; var p = this["webpackJsonpmev-explore"] = this["webpackJsonpmev-explore"] || [], f = p.push.bind(p); p.push = r, p = p.slice(); for (var i = 0; i < p.length; i++)r(p[i]); var a = f; t() }([])</script>
+  <script src="./MEV Explore_files/2.41a5c59e.chunk.js"></script>
+  <script src="./MEV Explore_files/main.481cab77.chunk.js"></script>
+</body>
+<grammarly-desktop-integration data-grammarly-shadow-root="true"></grammarly-desktop-integration>
+
+</html>
